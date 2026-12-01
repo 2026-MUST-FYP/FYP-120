@@ -1,0 +1,253 @@
+{
+  "status": "complete",
+  "seeds": [
+    20261224,
+    20261225
+  ],
+  "settings": {
+    "epochs": 12,
+    "imgsz": 512,
+    "batch": 16,
+    "workers": 0,
+    "device": 0,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.0003,
+    "lrf": 0.1,
+    "patience": 0,
+    "warmup_epochs": 1,
+    "warmup_bias_lr": 0.0,
+    "weight_decay": 0.0005,
+    "hsv_h": 0,
+    "hsv_s": 0,
+    "hsv_v": 0.25,
+    "degrees": 0,
+    "translate": 0.1,
+    "scale": 0.25,
+    "fliplr": 0.5,
+    "flipud": 0,
+    "mosaic": 0.5,
+    "close_mosaic": 0,
+    "mixup": 0.0,
+    "cache": false,
+    "amp": false,
+    "plots": false,
+    "exist_ok": false,
+    "verbose": false,
+    "iou": 0.5,
+    "max_det": 300
+  },
+  "validation_images": 426,
+  "training_presentations": 1258,
+  "training_manifest_sha256": "c139ea5abeda6c75bb8569f8785199de560022e7a7ac83e24f4aaff7fbe994f2",
+  "reference_sha256": "d31f020716e7bfd6e5bd153458c0915b8e37335930c01533f7553246b82a70bb",
+  "initial_weights_sha256": "041bc955c3f6cfb7a597d456b07e235cbc0807e4e33448beb5a7a5918fb37576",
+  "context_source_sha256": "d6a5e6be7128467fbe7963f9b340ae9fc3b167232edae5c28e04ba24c640ae77",
+  "runner_sha256": "5ca411c84d853e0b1267ebb5a840872ae0b4f9cae9e87e74266e7775d53ab95c",
+  "experiments": {
+    "20261224": {
+      "original_reem": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 12,
+          "all_tp": 49,
+          "negative_fp": 21,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.25,
+          "small_tp": 12,
+          "all_tp": 49,
+          "negative_fp": 21,
+          "seam_fp": 0
+        },
+        "map50": 0.16342,
+        "map50_95": 0.06039,
+        "checkpoint": "runs/reem_refinement/tongji_20261126_170555/original_reem/weights/last.pt",
+        "weights_sha256": "815698496b4dc66a806ea59984830a01d28b86d8f459669bc1b86535f1498d1d"
+      },
+      "detail_fusion_reem": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 13,
+          "all_tp": 62,
+          "negative_fp": 15,
+          "seam_fp": 1
+        },
+        "matched": {
+          "conf": 0.19297660887241366,
+          "small_tp": 18,
+          "all_tp": 70,
+          "negative_fp": 21,
+          "seam_fp": 1
+        },
+        "map50": 0.20207,
+        "map50_95": 0.08474,
+        "checkpoint": "runs/reem_refinement/tongji_20261126_170555/detail_fusion_reem/weights/last.pt",
+        "weights_sha256": "91306daaf8864c13e9a1e6917d69b326800c219c37082635541d2797fe600017"
+      },
+      "baseline": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 10,
+          "all_tp": 50,
+          "negative_fp": 16,
+          "seam_fp": 1
+        },
+        "matched": {
+          "conf": 0.22068774700164798,
+          "small_tp": 14,
+          "all_tp": 57,
+          "negative_fp": 21,
+          "seam_fp": 2
+        },
+        "map50": 0.16809,
+        "map50_95": 0.06922,
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261224/baseline/weights/last.pt",
+        "weights_sha256": "6c20d0df70b41487d58086d73acfed69f62919c9b64621ee33a31e25389f890d"
+      },
+      "context": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 14,
+          "all_tp": 63,
+          "negative_fp": 17,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.2039759159088135,
+          "small_tp": 18,
+          "all_tp": 72,
+          "negative_fp": 21,
+          "seam_fp": 1
+        },
+        "map50": 0.22374,
+        "map50_95": 0.09067,
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261224/context/weights/last.pt",
+        "weights_sha256": "c6ea27382944063bddf4f73302d38a84158da416b2a4ab4c1be2b1c7d47e750f"
+      },
+      "detail_context": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 17,
+          "all_tp": 65,
+          "negative_fp": 12,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.16936059296131137,
+          "small_tp": 21,
+          "all_tp": 78,
+          "negative_fp": 21,
+          "seam_fp": 2
+        },
+        "map50": 0.20802,
+        "map50_95": 0.08127,
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261224/detail_context/weights/last.pt",
+        "weights_sha256": "6d2df2338717720c86fa638bdf71b42db295f8192d01435e49e7153483f15ae2"
+      }
+    },
+    "20261225": {
+      "original_reem": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 13,
+          "all_tp": 57,
+          "negative_fp": 18,
+          "seam_fp": 1
+        },
+        "matched": {
+          "conf": 0.25,
+          "small_tp": 13,
+          "all_tp": 57,
+          "negative_fp": 18,
+          "seam_fp": 1
+        },
+        "map50": 0.20654,
+        "map50_95": 0.0887,
+        "checkpoint": "runs/reem_refinement/tongji_20261126_171404/original_reem/weights/last.pt",
+        "weights_sha256": "b93c4babcea6cd9391ecbee2897e1f968c38b10ab13a44e9d4a270f19f6d8c05"
+      },
+      "detail_fusion_reem": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 12,
+          "all_tp": 59,
+          "negative_fp": 21,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.2959034442901612,
+          "small_tp": 10,
+          "all_tp": 55,
+          "negative_fp": 18,
+          "seam_fp": 0
+        },
+        "map50": 0.19679,
+        "map50_95": 0.08608,
+        "checkpoint": "runs/reem_refinement/tongji_20261126_171404/detail_fusion_reem/weights/last.pt",
+        "weights_sha256": "a3397512e1d30ab74c113afeebf6a51a00691792b15867fc193c8fa288d918ba"
+      },
+      "baseline": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 13,
+          "all_tp": 57,
+          "negative_fp": 22,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.2753013968467713,
+          "small_tp": 12,
+          "all_tp": 55,
+          "negative_fp": 18,
+          "seam_fp": 0
+        },
+        "map50": 0.19299,
+        "map50_95": 0.08213,
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261225/baseline/weights/last.pt",
+        "weights_sha256": "6bfe0dde8189efaa2554712db039ba7bd1c162f4a5e66428011cb1badd44e867"
+      },
+      "context": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 10,
+          "all_tp": 56,
+          "negative_fp": 16,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.2253237068653107,
+          "small_tp": 14,
+          "all_tp": 61,
+          "negative_fp": 18,
+          "seam_fp": 1
+        },
+        "map50": 0.18443,
+        "map50_95": 0.07622,
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261225/context/weights/last.pt",
+        "weights_sha256": "ae35d78c8834acc27f95604542d1c5bdca6881935295eaf1d582b58e844bfa10"
+      },
+      "detail_context": {
+        "fixed": {
+          "conf": 0.25,
+          "small_tp": 12,
+          "all_tp": 61,
+          "negative_fp": 15,
+          "seam_fp": 0
+        },
+        "matched": {
+          "conf": 0.21797759830951693,
+          "small_tp": 15,
+          "all_tp": 66,
+          "negative_fp": 18,
+          "seam_fp": 0
+        },
+        "map50": 0.19495,
+        "map50_95": 0.08003,
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261225/detail_context/weights/last.pt",
+        "weights_sha256": "14a11b4a7e1784ddf64f32fd58204d6f6c952fea2bcae232908342a0b504b810"
+      }
+    }
+  }
+}
