@@ -1,0 +1,402 @@
+{
+  "status": "complete",
+  "comparison_sha256": "76c5e792f0ccd064fa5f045145d4e1865a80537af05607372ba8c7759fdceeaf",
+  "runner_sha256": "b61a4fc61ada1ba300528b6ecf3b06f93dab843284632b6cdeba92d6d3e71696",
+  "baseline_review_sha256": "dca7a87aa9765a39f604c34a0f78456bbffb203fe9da6fc5c675bef999d76a6b",
+  "box_review_evaluation_sha256": "1c475e2ddfe0fbcd1c6495af94a8b18056b465f76cc3491f03fe7c0bc4bceaa4",
+  "validation": {
+    "20261224": {
+      "detail_fusion_reem": {
+        "operating_point": {
+          "conf": 0.25570471363308983,
+          "small_tp": 21,
+          "all_tp": 77,
+          "negative_fp": 21,
+          "seam_fp": 1
+        },
+        "map50": 0.2620482997186803,
+        "map50_95": 0.11683242917382933
+      },
+      "detail_p2_detection": {
+        "operating_point": {
+          "conf": 0.295297295883751,
+          "small_tp": 13,
+          "all_tp": 56,
+          "negative_fp": 21,
+          "seam_fp": 0
+        },
+        "map50": 0.2123969623531279,
+        "map50_95": 0.09325356376580647
+      },
+      "detail_context": {
+        "operating_point": {
+          "conf": 0.28380198100667575,
+          "small_tp": 20,
+          "all_tp": 73,
+          "negative_fp": 16,
+          "seam_fp": 1
+        },
+        "map50": 0.2516946379775929,
+        "map50_95": 0.11156278703934733
+      }
+    },
+    "20261225": {
+      "detail_fusion_reem": {
+        "operating_point": {
+          "conf": 0.29286142435312357,
+          "small_tp": 14,
+          "all_tp": 63,
+          "negative_fp": 11,
+          "seam_fp": 0
+        },
+        "map50": 0.22735903920052836,
+        "map50_95": 0.10655581620161461
+      },
+      "detail_p2_detection": {
+        "operating_point": {
+          "conf": 0.5199082792847919,
+          "small_tp": 6,
+          "all_tp": 40,
+          "negative_fp": 6,
+          "seam_fp": 0
+        },
+        "map50": 0.2147454099342464,
+        "map50_95": 0.1009146458544298
+      },
+      "detail_context": {
+        "operating_point": {
+          "conf": 0.4095195407107675,
+          "small_tp": 13,
+          "all_tp": 61,
+          "negative_fp": 11,
+          "seam_fp": 0
+        },
+        "map50": 0.22331386506333367,
+        "map50_95": 0.09744315236436704
+      }
+    }
+  },
+  "models": {
+    "20261224": {
+      "detail_fusion_reem": {
+        "checkpoint": "runs/reem_refinement/tongji_20261126_170555/detail_fusion_reem/weights/last.pt",
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.6072294172375154,
+            3.086219006773082,
+            1.3711024620579106,
+            0.177351141978454,
+            0.02756925128142922,
+            0.7262747550974858,
+            0.04145239514210882
+          ],
+          "scale": [
+            1.0501921135719847,
+            0.5846170032392315,
+            0.661262856871534,
+            0.13501918778623367,
+            0.0203889606873211,
+            0.04530562125184841,
+            0.018277978632315426
+          ],
+          "weights": [
+            1.0867848762636023,
+            0.11089120234331919,
+            0.3298391154028758,
+            -0.21147353840295105,
+            0.18156706070088988,
+            -0.13188058672077924,
+            -0.15422700425157182
+          ],
+          "bias": -1.150875950584981,
+          "training_boxes": 375,
+          "matched_training_boxes": 121,
+          "training_images": 140
+        },
+        "threshold": 0.25570471363308983,
+        "weights_sha256": "91306daaf8864c13e9a1e6917d69b326800c219c37082635541d2797fe600017"
+      },
+      "detail_p2_detection": {
+        "checkpoint": "runs/reem_refinement/p2_detection_20261201_172230/20261224/detail_p2_detection/weights/last.pt",
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.8649907438212205,
+            2.975656138366854,
+            1.2756014724798057,
+            0.19741982582544956,
+            0.02824644639235408,
+            0.7344360752241134,
+            0.041148833685946726
+          ],
+          "scale": [
+            0.9465830566236388,
+            0.6052758126255732,
+            0.6655244547614447,
+            0.14167334351402006,
+            0.021476535103743404,
+            0.06399457145560154,
+            0.01937544728524885
+          ],
+          "weights": [
+            1.1764429911908474,
+            0.08135469618479305,
+            0.5711322701404516,
+            -0.11616115040714735,
+            -0.09699185363163318,
+            -0.22106293027789817,
+            -0.08645585649935061
+          ],
+          "bias": -1.7566980957628802,
+          "training_boxes": 653,
+          "matched_training_boxes": 138,
+          "training_images": 140
+        },
+        "threshold": 0.295297295883751,
+        "weights_sha256": "d40c4e5847a4f48f99e06025a4b1f92f4dd591ae835f7a0a0c00ca9ef27417e8"
+      },
+      "detail_context": {
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261224/detail_context/weights/last.pt",
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.6313766513395733,
+            3.022550032259686,
+            1.3779309427416175,
+            0.19140656023144167,
+            0.027444746191405373,
+            0.7375276711952395,
+            0.04057458066015758
+          ],
+          "scale": [
+            1.0370744060193458,
+            0.5220152177413494,
+            0.6756018461544867,
+            0.1400375176742503,
+            0.0204812470044185,
+            0.05295329098181395,
+            0.01814762876897462
+          ],
+          "weights": [
+            1.1776576183990013,
+            0.1163877223103554,
+            0.2625618746342126,
+            -0.23226835446234922,
+            0.12012708768285016,
+            -0.011371206445591225,
+            -0.21019489266503516
+          ],
+          "bias": -1.1602509729998753,
+          "training_boxes": 378,
+          "matched_training_boxes": 125,
+          "training_images": 140
+        },
+        "threshold": 0.28380198100667575,
+        "weights_sha256": "6d2df2338717720c86fa638bdf71b42db295f8192d01435e49e7153483f15ae2"
+      }
+    },
+    "20261225": {
+      "detail_fusion_reem": {
+        "checkpoint": "runs/reem_refinement/tongji_20261126_171404/detail_fusion_reem/weights/last.pt",
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.8211338020556855,
+            3.0147037445874028,
+            1.326166355363021,
+            0.18414773011004662,
+            0.02580096904546562,
+            0.7324941996862883,
+            0.038890017673388316
+          ],
+          "scale": [
+            0.988933990172922,
+            0.5138127593124334,
+            0.6766344618297836,
+            0.13847829796307543,
+            0.02008995955903717,
+            0.04703931337347675,
+            0.018988530052832707
+          ],
+          "weights": [
+            0.9568025292987077,
+            -0.0447737965646905,
+            0.5193904504776179,
+            -0.31924920036434606,
+            0.04113331075726792,
+            -0.019122909984329126,
+            -0.08413039474130188
+          ],
+          "bias": -1.6440884039236967,
+          "training_boxes": 455,
+          "matched_training_boxes": 123,
+          "training_images": 140
+        },
+        "threshold": 0.29286142435312357,
+        "weights_sha256": "a3397512e1d30ab74c113afeebf6a51a00691792b15867fc193c8fa288d918ba"
+      },
+      "detail_p2_detection": {
+        "checkpoint": "runs/reem_refinement/p2_detection_20261201_172230/20261225/detail_p2_detection/weights/last.pt",
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.7561465523251638,
+            3.000925486474927,
+            1.3385926536180761,
+            0.18762191604300513,
+            0.02857986483685323,
+            0.7267569124377224,
+            0.04138649540603265
+          ],
+          "scale": [
+            1.0375258118903659,
+            0.5614784606919799,
+            0.6560979860732258,
+            0.1357244777050585,
+            0.02051063418677725,
+            0.07520141965983378,
+            0.019415499701541966
+          ],
+          "weights": [
+            1.4629398265732565,
+            0.0010437639036505204,
+            0.16276590345621558,
+            -0.4297193533295257,
+            0.0029895901608163683,
+            0.3247514494622534,
+            -0.035479161283763466
+          ],
+          "bias": -1.875262770225215,
+          "training_boxes": 582,
+          "matched_training_boxes": 138,
+          "training_images": 140
+        },
+        "threshold": 0.5199082792847919,
+        "weights_sha256": "1925b8ae042e5014e11ba16aaf1c47f4dc1315d5a5c41d97b70de9efd3bcd07d"
+      },
+      "detail_context": {
+        "checkpoint": "runs/reem_refinement/p2_context_pair_20261201_112428/20261225/detail_context/weights/last.pt",
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.6937935057986522,
+            3.0319091399007294,
+            1.3453589831538566,
+            0.17470050675567428,
+            0.027242802476188294,
+            0.7330748609088473,
+            0.040266326325278476
+          ],
+          "scale": [
+            1.0690756202565936,
+            0.5317000884889731,
+            0.6640872398198198,
+            0.12635269815144992,
+            0.02030961922446448,
+            0.05001012028457837,
+            0.017681460161245457
+          ],
+          "weights": [
+            1.263484398268166,
+            0.115768831132221,
+            0.041357394445855296,
+            -0.1112259954648494,
+            0.23171173479119575,
+            -0.0954940683605582,
+            -0.06406447794367365
+          ],
+          "bias": -1.5838533986462486,
+          "training_boxes": 430,
+          "matched_training_boxes": 116,
+          "training_images": 140
+        },
+        "threshold": 0.4095195407107675,
+        "weights_sha256": "14a11b4a7e1784ddf64f32fd58204d6f6c952fea2bcae232908342a0b504b810"
+      }
+    }
+  },
+  "test": {},
+  "validation_decisions": {
+    "detail_p2_detection": {
+      "passed": false,
+      "small_deltas": [
+        -8,
+        -8
+      ],
+      "seam_deltas": [
+        -1,
+        0
+      ],
+      "map50_95_deltas": [
+        -0.023578865408022856,
+        -0.00564117034718481
+      ]
+    },
+    "detail_context": {
+      "passed": false,
+      "small_deltas": [
+        -1,
+        -1
+      ],
+      "seam_deltas": [
+        0,
+        0
+      ],
+      "map50_95_deltas": [
+        -0.005269642134482,
+        -0.00911266383724757
+      ]
+    }
+  },
+  "selected": null,
+  "passed": false
+}
