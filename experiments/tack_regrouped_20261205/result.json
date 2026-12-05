@@ -1,0 +1,362 @@
+{
+  "status": "complete",
+  "data_counts": {
+    "train": {
+      "images": 1500,
+      "positive": 366,
+      "negative": 1134,
+      "boxes": 1082,
+      "sequence_groups": 14,
+      "by_tunnel": {
+        "TA": 553,
+        "TB": 947
+      }
+    },
+    "val": {
+      "images": 502,
+      "positive": 97,
+      "negative": 405,
+      "boxes": 336,
+      "sequence_groups": 5,
+      "by_tunnel": {
+        "TA": 214,
+        "TB": 288
+      }
+    },
+    "test": {
+      "images": 462,
+      "positive": 133,
+      "negative": 329,
+      "boxes": 361,
+      "sequence_groups": 5,
+      "by_tunnel": {
+        "TA": 163,
+        "TB": 299
+      }
+    },
+    "unseen_tc": {
+      "images": 1305,
+      "positive": 184,
+      "negative": 1121,
+      "boxes": 306,
+      "sequence_groups": 13,
+      "by_tunnel": {
+        "TC": 1305
+      }
+    }
+  },
+  "detector_training": {
+    "TACK": 1500,
+    "LinkCrack": 580,
+    "Tongji": 98,
+    "total_unique": 2178
+  },
+  "experiments": {
+    "20261205": {
+      "detectors": {
+        "original_reem": {
+          "checkpoint": "runs/tack_regrouped_20261205/seed_20261205/original_reem/weights/best.pt",
+          "weights_sha256": "8a2ff0933ee2723ba044ec9a9f6390d4ff3d7a315fd8d51f5d8ddb3c6450f57f",
+          "epochs": 20,
+          "elapsed_seconds": 754.0470000000205,
+          "best_epoch_by_validation": 20,
+          "standard_test": {
+            "map50": 0.339880205049507,
+            "map50_95": 0.19111823005338835,
+            "weights_sha256": "8a2ff0933ee2723ba044ec9a9f6390d4ff3d7a315fd8d51f5d8ddb3c6450f57f"
+          }
+        },
+        "detail_fusion_reem": {
+          "checkpoint": "runs/tack_regrouped_20261205/seed_20261205/detail_fusion_reem/weights/best.pt",
+          "weights_sha256": "a19d54984525f433ade1274115b022dfeaf2d461e4bb0576378186744dd2f079",
+          "epochs": 20,
+          "elapsed_seconds": 762.0939999999828,
+          "best_epoch_by_validation": 16,
+          "standard_test": {
+            "map50": 0.33119982166975326,
+            "map50_95": 0.18590162546824224,
+            "weights_sha256": "a19d54984525f433ade1274115b022dfeaf2d461e4bb0576378186744dd2f079"
+          }
+        }
+      },
+      "review": {
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.8711941071921636,
+            3.1834381958416307,
+            1.3530784716660786,
+            0.2746033908554499,
+            0.07219249023145902,
+            0.7441265869260005,
+            0.07232149705780404
+          ],
+          "scale": [
+            1.1289606426848324,
+            0.5865417425461721,
+            0.6496990820703452,
+            0.1554791472245551,
+            0.08862223045884535,
+            0.06810307836128648,
+            0.04925370348811358
+          ],
+          "weights": [
+            1.3627029698716542,
+            0.1413228901047473,
+            0.24656308074498293,
+            0.15481202559940477,
+            0.017051905412854992,
+            -0.0030558901718762727,
+            0.1147795916032563
+          ],
+          "bias": -1.456923254999087,
+          "training_boxes": 3674,
+          "matched_training_boxes": 807,
+          "training_images": 1500,
+          "images_with_candidates": 545
+        },
+        "threshold": 0.5056331785077302
+      },
+      "thresholds": {
+        "original_reem": 0.25,
+        "detail_fusion_reem": 0.29480010271072393,
+        "box_review": 0.5056331785077302
+      },
+      "validation_operating_points": {
+        "original_reem": {
+          "conf": 0.25,
+          "small_tp": 41,
+          "all_tp": 61,
+          "negative_fp": 9,
+          "seam_fp": 0
+        },
+        "detail_fusion_reem": {
+          "conf": 0.29480010271072393,
+          "small_tp": 17,
+          "all_tp": 39,
+          "negative_fp": 9,
+          "seam_fp": 0
+        },
+        "box_review": {
+          "conf": 0.5056331785077302,
+          "small_tp": 9,
+          "all_tp": 27,
+          "negative_fp": 9,
+          "seam_fp": 0
+        }
+      },
+      "test_operating_points": {
+        "original_reem": {
+          "conf": 0.25,
+          "small_tp": 25,
+          "all_tp": 102,
+          "negative_fp": 16,
+          "seam_fp": 0
+        },
+        "detail_fusion_reem": {
+          "conf": 0.29480010271072393,
+          "small_tp": 21,
+          "all_tp": 92,
+          "negative_fp": 13,
+          "seam_fp": 0
+        },
+        "box_review": {
+          "conf": 0.5056331785077302,
+          "small_tp": 11,
+          "all_tp": 83,
+          "negative_fp": 10,
+          "seam_fp": 0
+        }
+      },
+      "fixed_025_test": {
+        "original_reem": {
+          "conf": 0.25,
+          "small_tp": 25,
+          "all_tp": 102,
+          "negative_fp": 16,
+          "seam_fp": 0
+        },
+        "detail_fusion_reem": {
+          "conf": 0.25,
+          "small_tp": 26,
+          "all_tp": 106,
+          "negative_fp": 21,
+          "seam_fp": 0
+        }
+      },
+      "candidate_only_map": {
+        "before_review": {
+          "map50": 0.3381392738513913,
+          "map50_95": 0.19528039235937877
+        },
+        "after_review": {
+          "map50": 0.3476829563803051,
+          "map50_95": 0.20046583571152027
+        }
+      }
+    },
+    "20261206": {
+      "detectors": {
+        "original_reem": {
+          "checkpoint": "runs/tack_regrouped_20261205/seed_20261206/original_reem/weights/best.pt",
+          "weights_sha256": "44f444ba2f97c069f133fd048948a1cb9d9d5ca698c3217ad3ee7beb4ab056fb",
+          "epochs": 20,
+          "elapsed_seconds": 720.5469999999623,
+          "best_epoch_by_validation": 16,
+          "standard_test": {
+            "map50": 0.3234084835781592,
+            "map50_95": 0.1670016844047474,
+            "weights_sha256": "44f444ba2f97c069f133fd048948a1cb9d9d5ca698c3217ad3ee7beb4ab056fb"
+          }
+        },
+        "detail_fusion_reem": {
+          "checkpoint": "runs/tack_regrouped_20261205/seed_20261206/detail_fusion_reem/weights/best.pt",
+          "weights_sha256": "a843d2420bdde47b72042afe0dc1be0f0ade6c6bd5d19146492d89de40629d6c",
+          "epochs": 20,
+          "elapsed_seconds": 908.7970000000205,
+          "best_epoch_by_validation": 19,
+          "standard_test": {
+            "map50": 0.34253600480904567,
+            "map50_95": 0.18153326379133242,
+            "weights_sha256": "a843d2420bdde47b72042afe0dc1be0f0ade6c6bd5d19146492d89de40629d6c"
+          }
+        }
+      },
+      "review": {
+        "calibration": {
+          "features": [
+            "detector_logit",
+            "log_short_side",
+            "log_aspect",
+            "line_coherence",
+            "edge_density",
+            "edge_center_ratio",
+            "intensity_spread"
+          ],
+          "mean": [
+            -1.7804060889536875,
+            3.1652801441440763,
+            1.376431350736319,
+            0.29310830849831176,
+            0.0789503753709325,
+            0.7476450159065242,
+            0.07515051486693275
+          ],
+          "scale": [
+            1.1646366970178257,
+            0.5987948946732038,
+            0.6280819889596241,
+            0.1641251025526364,
+            0.09465943262337444,
+            0.07149086996443813,
+            0.04988893885346063
+          ],
+          "weights": [
+            1.3269604588758357,
+            0.16429138023774917,
+            0.2215857302470027,
+            0.10796287241966585,
+            -0.17048973882114637,
+            0.04728189850240117,
+            0.290397324393988
+          ],
+          "bias": -0.9525560329048418,
+          "training_boxes": 2928,
+          "matched_training_boxes": 777,
+          "training_images": 1500,
+          "images_with_candidates": 475
+        },
+        "threshold": 0.5151988686098582
+      },
+      "thresholds": {
+        "original_reem": 0.25,
+        "detail_fusion_reem": 0.23601458966732028,
+        "box_review": 0.5151988686098582
+      },
+      "validation_operating_points": {
+        "original_reem": {
+          "conf": 0.25,
+          "small_tp": 33,
+          "all_tp": 55,
+          "negative_fp": 6,
+          "seam_fp": 0
+        },
+        "detail_fusion_reem": {
+          "conf": 0.23601458966732028,
+          "small_tp": 29,
+          "all_tp": 50,
+          "negative_fp": 6,
+          "seam_fp": 0
+        },
+        "box_review": {
+          "conf": 0.5151988686098582,
+          "small_tp": 12,
+          "all_tp": 30,
+          "negative_fp": 6,
+          "seam_fp": 0
+        }
+      },
+      "test_operating_points": {
+        "original_reem": {
+          "conf": 0.25,
+          "small_tp": 24,
+          "all_tp": 101,
+          "negative_fp": 14,
+          "seam_fp": 0
+        },
+        "detail_fusion_reem": {
+          "conf": 0.23601458966732028,
+          "small_tp": 22,
+          "all_tp": 98,
+          "negative_fp": 7,
+          "seam_fp": 0
+        },
+        "box_review": {
+          "conf": 0.5151988686098582,
+          "small_tp": 10,
+          "all_tp": 84,
+          "negative_fp": 5,
+          "seam_fp": 0
+        }
+      },
+      "fixed_025_test": {
+        "original_reem": {
+          "conf": 0.25,
+          "small_tp": 24,
+          "all_tp": 101,
+          "negative_fp": 14,
+          "seam_fp": 0
+        },
+        "detail_fusion_reem": {
+          "conf": 0.25,
+          "small_tp": 20,
+          "all_tp": 93,
+          "negative_fp": 7,
+          "seam_fp": 0
+        }
+      },
+      "candidate_only_map": {
+        "before_review": {
+          "map50": 0.35370069210337984,
+          "map50_95": 0.1988651912189362
+        },
+        "after_review": {
+          "map50": 0.36068591924763327,
+          "map50_95": 0.2039123935691916
+        }
+      }
+    }
+  },
+  "started_at": "2026-12-05T12:51:55.643322",
+  "finished_at": "2026-12-05T13:45:37.704535",
+  "test_seam_images": 3,
+  "validation_seam_images": 8
+}

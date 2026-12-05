@@ -1,0 +1,14 @@
+{
+  "20261224": {
+    "images_provided": 818,
+    "images_with_candidates": 599,
+    "candidate_boxes": 1731,
+    "matched_candidate_boxes": 766
+  },
+  "20261225": {
+    "images_provided": 818,
+    "images_with_candidates": 616,
+    "candidate_boxes": 1950,
+    "matched_candidate_boxes": 771
+  }
+}

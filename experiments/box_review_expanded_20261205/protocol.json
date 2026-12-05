@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-05T12:21:58.735716",
+  "purpose": "Fixed detector, 140-image scorer versus expanded unique mixed-training scorer",
+  "detector_retrained": false,
+  "scorer_features": 7,
+  "fit_C": 0.1,
+  "seed_checkpoints": {
+    "20261224": "runs/reem_refinement/tongji_20261126_170555/detail_fusion_reem/weights/last.pt",
+    "20261225": "runs/reem_refinement/tongji_20261126_171404/detail_fusion_reem/weights/last.pt"
+  },
+  "training_inventory_sha256": "4e4a2b8c11d6493aad4ff4a2d76417c45311e3c7c106e3ee1c55b6c744a29ce4",
+  "runner_sha256": "0c371eccd5afada27027f0fe6c367eebee8714f8cad0f1514eccc6321d0bc638",
+  "threshold_rule": "For each scorer, use max of validation negative-image budget and validation seam-image budget thresholds; budgets from original fixed detector.",
+  "evaluation_rule": "Keep all outcomes; do not choose training configuration or thresholds on test outcomes.",
+  "evaluation_status": "Existing TACK test set previously examined; a repeated comparison, not a new untouched test.",
+  "training_change": "Add only pre-existing detector-training images. No reassignment from validation, test or TC.",
+  "target_fingerprint": "367036c5cefb0bfeb1e6a98f9fdf46505622435b31ba16a87c301cb4b0f03b09"
+}

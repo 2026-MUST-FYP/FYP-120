@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-12-05T12:51:53.175595",
+  "status": "frozen",
+  "assignment_seed": 20262198,
+  "metadata_balance_score": 0.010132979428019984,
+  "target_ratios": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "counts": {
+    "train": {
+      "images": 1500,
+      "positive": 366,
+      "negative": 1134,
+      "boxes": 1082,
+      "sequence_groups": 14,
+      "by_tunnel": {
+        "TA": 553,
+        "TB": 947
+      }
+    },
+    "val": {
+      "images": 502,
+      "positive": 97,
+      "negative": 405,
+      "boxes": 336,
+      "sequence_groups": 5,
+      "by_tunnel": {
+        "TA": 214,
+        "TB": 288
+      }
+    },
+    "test": {
+      "images": 462,
+      "positive": 133,
+      "negative": 329,
+      "boxes": 361,
+      "sequence_groups": 5,
+      "by_tunnel": {
+        "TA": 163,
+        "TB": 299
+      }
+    },
+    "unseen_tc": {
+      "images": 1305,
+      "positive": 184,
+      "negative": 1121,
+      "boxes": 306,
+      "sequence_groups": 13,
+      "by_tunnel": {
+        "TC": 1305
+      }
+    }
+  },
+  "detector_training": {
+    "TACK": 1500,
+    "LinkCrack": 580,
+    "Tongji": 98,
+    "total_unique": 2178
+  },
+  "scorer_training_images": 1500,
+  "group_rule": "Eight consecutive sorted numeric frame IDs per tunnel, across cameras and crops. Merge groups sharing identical RGB pixels.",
+  "limitation": "Adjacent sequence groups may remain visually correlated; historical TACK data have been examined before. This is a new grouped repartition, not a newly collected independent test.",
+  "excluded_existing": 5,
+  "source": "TACK local audited mask-derived crack bounding boxes; auxiliary LinkCrack and Tongji existing training images.",
+  "source_manifest_sha256": "d6286919451b7f3384b4f2f3a2c16007088891c78d02aafe1d76962babe66ddf"
+}
